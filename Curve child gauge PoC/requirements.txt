@@ -1,0 +1,11 @@
+# Install into a dedicated venv, for example:
+#   uv venv .venv
+#   uv pip install --python .venv/bin/python -r requirements.txt
+#
+# The PoC was executed with this environment:
+#   /tmp/opencode/boa-env/bin/python
+
+titanoboa @ git+https://github.com/vyperlang/titanoboa@c9aa6c6f31661880157de2f518f5014eab597862
+vyper==0.3.10
+boa-solidity==0.1.1
+hypothesis==6.102.4

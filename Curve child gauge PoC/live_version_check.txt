@@ -1,0 +1,11 @@
+plasma manifest 1.1.0 onchain_impl 0x9a09ec1205bf6c4b1c853e849cd7ec23dfea842e onchain_version 1.2.0 manifest_impl 0xbb8A5E91295131Ce07B6Bfe301C49bcD925A2902 rpc https://rpc.plasma.to
+xdc RPC FAIL HTTPError HTTP Error 429: Too Many Requests
+unichain manifest 1.1.0 onchain_impl 0x9a09ec1205bf6c4b1c853e849cd7ec23dfea842e onchain_version 1.2.0 manifest_impl 0x506F594ceb4E33F5161139bAe3Ee911014df9f7f rpc https://mainnet.unichain.org
+sonic manifest 1.1.0 onchain_impl 0x9a09ec1205bf6c4b1c853e849cd7ec23dfea842e onchain_version 1.2.0 manifest_impl 0x8b3EFBEfa6eD222077455d6f0DCdA3bF4f3F57A6 rpc https://rpc.soniclabs.com
+ink manifest 1.1.0 onchain_impl 0x9a09ec1205bf6c4b1c853e849cd7ec23dfea842e onchain_version 1.2.0 manifest_impl 0xa7Ba18EeFcD9513230987eC2faB6711AF5AbD9c2 rpc https://rpc-gel.inkonchain.com
+arc RPC FAIL HTTPError HTTP Error 403: Forbidden
+stable RPC FAIL HTTPError HTTP Error 403: Forbidden
+etherlink manifest 1.1.0 onchain_impl 0x9a09ec1205bf6c4b1c853e849cd7ec23dfea842e onchain_version 1.2.0 manifest_impl 0xbb8A5E91295131Ce07B6Bfe301C49bcD925A2902 rpc https://node.mainnet.etherlink.com/
+robinhood RPC FAIL URLError <urlopen error [Errno 111] Connection refused>
+tac RPC FAIL HTTPError HTTP Error 403: Forbidden
+plume RPC FAIL HTTPError HTTP Error 403: Forbidden
