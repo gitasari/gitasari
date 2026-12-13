@@ -1,5 +1,0 @@
-plasma version '2.0.1' buggy_shift5 True fixed_shift2_add3 False bytes 4620
-unichain version '2.0.1' buggy_shift5 True fixed_shift2_add3 False bytes 4620
-sonic version '2.0.1' buggy_shift5 True fixed_shift2_add3 False bytes 4711
-ink version '2.0.1' buggy_shift5 True fixed_shift2_add3 False bytes 4711
-etherlink version '2.0.1' buggy_shift5 True fixed_shift2_add3 False bytes 4620
